@@ -3,31 +3,31 @@
 
 The 15 Claude Code skills with the most GitHub stars that pass the checks below, each described from its own README and ranked again every day.
 
-Updated 18 December 2026 from GitHub.
+Updated 19 December 2026 from GitHub.
 
 Charts, filters and the week and month rankings are on [selan.ai/top/claude-code-skills](https://selan.ai/top/claude-code-skills).
 
 ## All time
 
-By GitHub stars on 18 December 2026.
+By GitHub stars on 19 December 2026.
 
 | # | Skill | What it does | Type | Category | Stars |  |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [mattpocock/skills](https://github.com/mattpocock/skills) | Matt Pocock's everyday engineering skills, kept small and composable so you adapt them instead of handing a framework the whole process. | Skill pack | Planning and review | 351,098 | [details](https://selan.ai/top/claude-code-skills/mattpocock-skills) |
-| 2 | [obra/superpowers](https://github.com/obra/superpowers) | Composable skills that make a coding agent draw out a spec, write a plan, then build it test-first through subagents that review each task. | Plugin | Planning and review | 339,911 | [details](https://selan.ai/top/claude-code-skills/obra-superpowers) |
-| 3 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | A plugin of 311 skills, 71 agents, hooks and rules that make an agent plan before it builds, test its changes, review its own work and keep what it learns. | Plugin | Planning and review | 324,434 | [details](https://selan.ai/top/claude-code-skills/affaan-m-ecc) |
-| 4 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | One skill that makes the agent write only the code a task needs, without cutting validation, security or tests, plus commands to review a change and audit a repository. | Single skill | Efficiency | 215,546 | [details](https://selan.ai/top/claude-code-skills/dietrichgebert-ponytail) |
-| 5 | [anthropics/skills](https://github.com/anthropics/skills) | Anthropic's own skills for Claude, from the Word, PDF, PowerPoint and Excel skills behind its file creation to art, design, web app testing and MCP server building. | Skill pack | Documents | 209,148 | [details](https://selan.ai/top/claude-code-skills/anthropics-skills) |
-| 6 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | A design skill that generates a design system for a project, choosing from its own catalogue of 79 UI styles, 192 colour palettes and 74 font pairings. | Single skill | Frontend design | 165,058 | [details](https://selan.ai/top/claude-code-skills/nextlevelbuilder-ui-ux-pro-max-skill) |
-| 7 | [garrytan/gstack](https://github.com/garrytan/gstack) | Garry Tan's skills that make Claude Code act as an engineering team: product and architecture review, code review, QA in a real browser and a security audit, each a command. | Skill pack | Planning and review | 144,698 | [details](https://selan.ai/top/claude-code-skills/garrytan-gstack) |
-| 8 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | Skills that give a coding agent an art direction, real photographs and a way to check its work in a browser, so the sites it designs stop looking average. | Skill pack | Frontend design | 130,513 | [details](https://selan.ai/top/claude-code-skills/leonxlnx-taste-skill) |
-| 9 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | A design skill that gives a coding agent 24 commands and 62 detector rules to steer its frontend work away from generic AI-looking design. | Single skill | Frontend design | 127,843 | [details](https://selan.ai/top/claude-code-skills/pbakaus-impeccable) |
-| 10 | [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | Makes an agent reply in clipped sentences and read less while code stays exact, and its README reports 33% fewer input tokens across whole Claude Code sessions. | Plugin | Efficiency | 127,325 | [details](https://selan.ai/top/claude-code-skills/juliusbrussee-caveman) |
-| 11 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | Addy Osmani's engineering skills for each stage of building software, from spec and plan to test, review and ship, behind nine slash commands. | Plugin | Planning and review | 125,513 | [details](https://selan.ai/top/claude-code-skills/addyosmani-agent-skills) |
-| 12 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | Captures what Claude Code does in each session as compressed summaries and makes them available to later sessions, so context carries over. | Plugin | Memory | 123,263 | [details](https://selan.ai/top/claude-code-skills/thedotmack-claude-mem) |
-| 13 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | Sets up the command-line tools and a skill that let an agent read and search the web, X, Reddit, YouTube, Bilibili, XiaoHongShu, GitHub and RSS feeds. | Single skill | Web research | 121,767 | [details](https://selan.ai/top/claude-code-skills/panniantong-agent-reach) |
-| 14 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | A skill that turns a description, a plan or a repository into an interactive HTML diagram you can explore, change and share. | Single skill | Diagrams and maps | 111,946 | [details](https://selan.ai/top/claude-code-skills/tt-a1i-archify) |
-| 15 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Skills and a plugin that let a coding agent write HTML, CSS and JavaScript and render it to deterministic MP4 video. | Plugin | Frontend design | 109,734 | [details](https://selan.ai/top/claude-code-skills/heygen-com-hyperframes) |
+| 1 | [mattpocock/skills](https://github.com/mattpocock/skills) | Matt Pocock's everyday engineering skills, kept small and composable so you adapt them instead of handing a framework the whole process. | Skill pack | Planning and review | 352,216 | [details](https://selan.ai/top/claude-code-skills/mattpocock-skills) |
+| 2 | [obra/superpowers](https://github.com/obra/superpowers) | Composable skills that make a coding agent draw out a spec, write a plan, then build it test-first through subagents that review each task. | Plugin | Planning and review | 340,521 | [details](https://selan.ai/top/claude-code-skills/obra-superpowers) |
+| 3 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | A plugin of 311 skills, 71 agents, hooks and rules that make an agent plan before it builds, test its changes, review its own work and keep what it learns. | Plugin | Planning and review | 324,767 | [details](https://selan.ai/top/claude-code-skills/affaan-m-ecc) |
+| 4 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | One skill that makes the agent write only the code a task needs, without cutting validation, security or tests, plus commands to review a change and audit a repository. | Single skill | Efficiency | 216,139 | [details](https://selan.ai/top/claude-code-skills/dietrichgebert-ponytail) |
+| 5 | [anthropics/skills](https://github.com/anthropics/skills) | Anthropic's own skills for Claude, from the Word, PDF, PowerPoint and Excel skills behind its file creation to art, design, web app testing and MCP server building. | Skill pack | Documents | 209,591 | [details](https://selan.ai/top/claude-code-skills/anthropics-skills) |
+| 6 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | A design skill that generates a design system for a project, choosing from its own catalogue of 79 UI styles, 192 colour palettes and 74 font pairings. | Single skill | Frontend design | 165,419 | [details](https://selan.ai/top/claude-code-skills/nextlevelbuilder-ui-ux-pro-max-skill) |
+| 7 | [garrytan/gstack](https://github.com/garrytan/gstack) | Garry Tan's skills that make Claude Code act as an engineering team: product and architecture review, code review, QA in a real browser and a security audit, each a command. | Skill pack | Planning and review | 144,889 | [details](https://selan.ai/top/claude-code-skills/garrytan-gstack) |
+| 8 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | Skills that give a coding agent an art direction, real photographs and a way to check its work in a browser, so the sites it designs stop looking average. | Skill pack | Frontend design | 131,078 | [details](https://selan.ai/top/claude-code-skills/leonxlnx-taste-skill) |
+| 9 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | A design skill that gives a coding agent 24 commands and 62 detector rules to steer its frontend work away from generic AI-looking design. | Single skill | Frontend design | 128,210 | [details](https://selan.ai/top/claude-code-skills/pbakaus-impeccable) |
+| 10 | [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | Makes an agent reply in clipped sentences and read less while code stays exact, and its README reports 33% fewer input tokens across whole Claude Code sessions. | Plugin | Efficiency | 127,524 | [details](https://selan.ai/top/claude-code-skills/juliusbrussee-caveman) |
+| 11 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | Addy Osmani's engineering skills for each stage of building software, from spec and plan to test, review and ship, behind nine slash commands. | Plugin | Planning and review | 125,662 | [details](https://selan.ai/top/claude-code-skills/addyosmani-agent-skills) |
+| 12 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | Captures what Claude Code does in each session as compressed summaries and makes them available to later sessions, so context carries over. | Plugin | Memory | 123,374 | [details](https://selan.ai/top/claude-code-skills/thedotmack-claude-mem) |
+| 13 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | Sets up the command-line tools and a skill that let an agent read and search the web, X, Reddit, YouTube, Bilibili, XiaoHongShu, GitHub and RSS feeds. | Single skill | Web research | 121,993 | [details](https://selan.ai/top/claude-code-skills/panniantong-agent-reach) |
+| 14 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | A skill that turns a description, a plan or a repository into an interactive HTML diagram you can explore, change and share. | Single skill | Diagrams and maps | 112,189 | [details](https://selan.ai/top/claude-code-skills/tt-a1i-archify) |
+| 15 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Skills and a plugin that let a coding agent write HTML, CSS and JavaScript and render it to deterministic MP4 video. | Plugin | Frontend design | 110,229 | [details](https://selan.ai/top/claude-code-skills/heygen-com-hyperframes) |
 
 ## Trending this week
 
@@ -35,11 +35,11 @@ By stars gained, forks gained, commits, people committing and releases in the la
 
 | # | Skill | Stars gained | Forks | Commits | People committing | Releases |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | +11,285 | +937 | 338 | 19 | 10 |
-| 2 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | +6,920 | +1,109 | 9 | 3 | 1 |
-| 3 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | +3,470 | +557 | 359 | 36 | 0 |
-| 4 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | +2,741 | +288 | 512 | 6 | 21 |
-| 5 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | +737 | +147 | 251 | 42 | 12 |
+| 1 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | +11,425 | +955 | 331 | 29 | 7 |
+| 2 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | +3,338 | +543 | 484 | 53 | 0 |
+| 3 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | +6,557 | +1,074 | 5 | 1 | 0 |
+| 4 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | +4,141 | +377 | 372 | 13 | 1 |
+| 5 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | +2,698 | +281 | 483 | 6 | 17 |
 
 [All 15, this week](https://selan.ai/top/claude-code-skills/this-week)
 
@@ -49,18 +49,18 @@ By stars gained, forks gained, commits, people committing and releases in the la
 
 | # | Skill | Stars gained | Forks | Commits | People committing | Releases |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | +23,635 | +2,474 | 1,808 | 59 | 80 |
-| 2 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | +22,246 | +2,475 | 27 | 13 | 1 |
-| 3 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | +18,724 | +2,912 | 545 | 52 | 0 |
-| 4 | [obra/superpowers](https://github.com/obra/superpowers) | +20,426 | +2,359 | 1 | 1 | 1 |
-| 5 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | +15,502 | +1,321 | 1,975 | 11 | 65 |
+| 1 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | +23,605 | +2,467 | 1,807 | 67 | 79 |
+| 2 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | +18,081 | +2,816 | 656 | 66 | 0 |
+| 3 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | +21,943 | +2,460 | 27 | 13 | 1 |
+| 4 | [mattpocock/skills](https://github.com/mattpocock/skills) | +24,633 | +2,771 | 64 | 2 | 0 |
+| 5 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | +15,206 | +1,316 | 1,931 | 11 | 64 |
 
 [All 15, this month](https://selan.ai/top/claude-code-skills/this-month)
 
 ## How it is ranked
 
 - **All time** is total GitHub stars. **This week** and **this month** score the last 7 and 30 days on forks gained, commits, people committing and releases, each against the list's highest; stars gained join once a daily snapshot can measure the window.
-- Candidates are every repository linked from 5 curated lists and every one tagged with any of these topics: `claude-code-skills`, `claude-skills`, `agent-skills`, `claude-code-skill`, `claude-skill`, `claude-code-plugin`. Of the 1,363 checked, the 15 with the most stars that pass the checks are the list.
+- Candidates are every repository linked from 5 curated lists and every one tagged with any of these topics: `claude-code-skills`, `claude-skills`, `agent-skills`, `claude-code-skill`, `claude-skill`, `claude-code-plugin`. Of the 1,364 checked, the 15 with the most stars that pass the checks are the list.
 - Left out: forks, archived repositories, anything with no commit in six months, anything that ships no SKILL.md file, star farms, and anything with no licence GitHub can detect, unless at least 90% of its skill folders carry their own.
 - What each one does, its type and its category are written from its own README. The full method is on [selan.ai](https://selan.ai/top/claude-code-skills/method).
 
